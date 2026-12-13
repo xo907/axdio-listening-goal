@@ -1,0 +1,22 @@
+.lg { --lg: #14b8a6; max-width: 520px; margin: 0 auto; padding: 32px 20px 48px; display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.lg.lg-done { --lg: #22c55e; }
+.lg-sub { color: var(--text-2); }
+.lg-ring { position: relative; width: min(240px, 66vw); aspect-ratio: 1; }
+.lg-ring svg { width: 100%; height: 100%; }
+.lg-track, .lg-bar { fill: none; stroke-width: 16; }
+.lg-track { stroke: var(--elev-2); }
+.lg-bar { stroke: var(--lg); stroke-linecap: round; transition: stroke-dashoffset .6s ease; }
+.lg-mid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.lg-now { font-size: 34px; font-weight: 800; color: var(--text); }
+.lg-of { color: var(--text-2); font-size: 14px; }
+.lg-streak { display: flex; align-items: center; gap: 6px; color: var(--text-2); font-size: 15px; }
+.lg-streak svg { width: 20px; height: 20px; color: #f97316; fill: currentColor; }
+.lg-streak b { color: var(--text); font-size: 18px; }
+.lg-cal { display: grid; grid-template-columns: repeat(7, 22px); gap: 6px; }
+.lg-cal i { width: 22px; height: 22px; border-radius: 6px; background: color-mix(in srgb, var(--lg) calc(var(--p) * 70%), var(--elev)); }
+.lg-cal i.lg-hit { background: var(--lg); box-shadow: 0 0 0 2px color-mix(in srgb, var(--lg) 40%, transparent); }
+.lg-goal { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; color: var(--text-2); }
+.lg-goal span { width: 100%; text-align: center; font-weight: 700; color: var(--text); }
+.lg-goal button { border: 1px solid var(--line); background: var(--elev); color: var(--text); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.lg-goal button.lg-on { background: var(--lg); border-color: transparent; color: #fff; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .lg-bar { transition: none; } }

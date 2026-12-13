@@ -1,0 +1,24 @@
+{
+  "id": "listening-goal",
+  "name": "Listening Goal",
+  "version": "1.0.0",
+  "description": "Set yourself a daily listening goal, like 30 minutes, and watch the ring fill as you listen. It counts the time music actually plays, on all your devices together, keeps a streak of days you reached it, and shows today's progress on the home page.",
+  "author": "xo907",
+  "license": "MIT",
+  "homepage": "https://github.com/xo907/axdio-listening-goal",
+  "axdio": "2.12.0",
+  "api": 2,
+  "category": "player",
+  "tags": ["goals", "streak", "habits", "stats"],
+  "icon": "store/icon.png",
+  "server": "server.py",
+  "app": { "scripts": ["listening-goal.js"], "styles": ["listening-goal.css"] },
+  "settings": {
+    "id": "listening-goal",
+    "title": "Listening Goal",
+    "fields": [
+      { "key": "listening_goal_default", "type": "number", "label": "Starting goal (minutes a day)", "default": 30,
+        "min": 5, "max": 600, "public": true, "help": "What a listener's goal is until they choose their own." }
+    ]
+  }
+}
